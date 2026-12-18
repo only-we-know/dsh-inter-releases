@@ -19,7 +19,7 @@ inter 版与标准版的区别：应用名是 `DeepSeek Harness inter (Intel).ap
 - macOS 12：下载 `DeepSeekHarness-inter-0.3.0-rc.4-x64-macos12.zip`
 - macOS 13 及以上：下载 `DeepSeekHarness-inter-0.3.0-rc.4-x64-macos13.zip`
 
-两个包都在本仓库的 [Releases](https://github.com/keji501618950-a11y/dsh-inter-releases/releases) 页面里，
+两个包都在本仓库的 [Releases](https://github.com/only-we-know/dsh-inter-releases/releases) 页面里，
 下最新一版（Latest）对应的那个就行。只下与你系统对应的一个，不用两个都下。
 
 ### 2. 安装
@@ -39,7 +39,7 @@ inter 版与标准版的区别：应用名是 `DeepSeek Harness inter (Intel).ap
 
 ```bash
 # macOS 13 及以上（macOS 12 把 VARIANT 改成 inter-x64-macos12）
-export FEED='https://github.com/keji501618950-a11y/dsh-inter-releases/releases/latest/download'
+export FEED='https://github.com/only-we-know/dsh-inter-releases/releases/latest/download'
 export VARIANT='inter-x64-macos13'
 export TARGET="$HOME/Applications/DeepSeek Harness inter (Intel).app"
 
@@ -71,7 +71,7 @@ bash scripts/install-launchagent.sh --feed "$FEED" --variant "$VARIANT" --target
    不是 Intel Mac 就停下告诉用户，不要硬装。
 2. **下载**：从最新 Release 下载对应 zip，以及同版的 manifest
    （`latest-inter-x64-macos12.json` / `latest-inter-x64-macos13.json`，与系统对应的那个）。
-   更新源基址：`https://github.com/keji501618950-a11y/dsh-inter-releases/releases/latest/download`
+   更新源基址：`https://github.com/only-we-know/dsh-inter-releases/releases/latest/download`
 3. **验哈希**：用 manifest 里的 `sha256` 校验 zip（`shasum -a 256 <zip>`），
    并核对 manifest 的 `appVersion` 与 `file`。对不上就停下报告，**不要安装**。
 4. **安装 App**：解压后把 `DeepSeek Harness inter (Intel).app` 放进 `~/Applications`
@@ -82,7 +82,7 @@ bash scripts/install-launchagent.sh --feed "$FEED" --variant "$VARIANT" --target
 
    ```bash
    bash scripts/install-launchagent.sh \
-     --feed 'https://github.com/keji501618950-a11y/dsh-inter-releases/releases/latest/download' \
+     --feed 'https://github.com/only-we-know/dsh-inter-releases/releases/latest/download' \
      --variant 'inter-x64-macos13' \
      --target "$HOME/Applications/DeepSeek Harness inter (Intel).app"
    ```

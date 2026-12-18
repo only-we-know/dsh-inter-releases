@@ -7,7 +7,7 @@
 #   ./dsh-intel-updater.sh apply --force     # 应用正在运行时也强制替换（会先退出应用）
 #
 # 更新源可以是目录（NAS/共享盘/本地）也可以是 http(s)：
-#   FEED=https://github.com/keji501618950-a11y/dsh-inter-releases/releases/latest/download   # 本仓库 GitHub Releases（扁平资源）
+#   FEED=https://github.com/only-we-know/dsh-inter-releases/releases/latest/download   # 本仓库 GitHub Releases（扁平资源）
 #
 # 配置：~/.config/dsh-intel-updater.conf（KEY=VALUE）或环境变量。
 set -uo pipefail
@@ -72,7 +72,7 @@ ver_gt() { # 1 when $1 > $2
 
 is_url() { case "$1" in http://*|https://*) return 0 ;; *) return 1 ;; esac; }
 
-# GitHub Releases 源：https://github.com/keji501618950-a11y/dsh-inter-releases/releases/latest/download
+# GitHub Releases 源：https://github.com/only-we-know/dsh-inter-releases/releases/latest/download
 #（这类 URL 的资源是扁平的：latest-<variant>.json + <zip 原名>）
 is_github_release() { case "${FEED:-}" in https://github.com/*/releases/*) return 0 ;; *) return 1 ;; esac; }
 
@@ -104,7 +104,7 @@ app_running() {
 write_conf_hint() {
   cat <<EOF
 配置示例（写到 $CONF）：
-  FEED=https://github.com/keji501618950-a11y/dsh-inter-releases/releases/latest/download
+  FEED=https://github.com/only-we-know/dsh-inter-releases/releases/latest/download
   VARIANT=inter-x64-macos13       # macOS 12 改 inter-x64-macos12
   TARGET=$HOME/Applications/DeepSeek Harness inter (Intel).app
 EOF

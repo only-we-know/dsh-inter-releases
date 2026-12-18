@@ -1,7 +1,7 @@
 #!/bin/bash
 # Install the Intel updater as a per-user LaunchAgent on the Intel Mac.
 #
-#   ./install-launchagent.sh --feed https://github.com/keji501618950-a11y/dsh-inter-releases/releases/latest/download --variant inter-x64-macos13 --target "$HOME/Applications/DeepSeek Harness inter (Intel).app"
+#   ./install-launchagent.sh --feed https://github.com/only-we-know/dsh-inter-releases/releases/latest/download --variant inter-x64-macos13 --target "$HOME/Applications/DeepSeek Harness inter (Intel).app"
 #   ./install-launchagent.sh --uninstall
 #
 # Options: --feed <dir|url>  --variant inter-x64-macos12|inter-x64-macos13  --interval <hours>
